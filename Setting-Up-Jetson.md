@@ -6,7 +6,9 @@ The Jetson TX1 is a powerful video processing platform, but it requires some con
 
 ### Notes:
 1. There is a black USB drive at the build site with Ubuntu 14.04. You can live-boot it on any computer. The Jetpack is already downloaded on a external hard drive that is in the programmers's tote. You can run it from there.
-2. Once the process is complete, connect the Jetson to the internet and update it with the following commands:  
+2. The USB hard drive will automount at a path with spaces, which the JetPack will not tolerate. Unmount it and remount it to `/media/external`
+3. Look in the Downloads directory for a file named JetPack-L4T-3.0-linux-x64.run, and run it.
+4. Once the process is complete, connect the Jetson to the internet and update it with the following commands:  
    `sudo apt-get update`  
    `sudo apt-get upgrade`
 
